@@ -89,7 +89,6 @@
       err.hidden = true;
       const services = d.getAll('service');
       const lines = [
-        'Hello Savera, I would like a quote.', '',
         `Name: ${name}`, `Mobile: ${phone}`,
         d.get('email') && `Email: ${d.get('email')}`,
         d.get('city') && `Location: ${d.get('city')}`,
@@ -98,7 +97,7 @@
         d.get('budget') && `Budget: ${d.get('budget')}`,
         (d.get('message') || '').trim() && `\n${d.get('message').trim()}`,
       ].filter(Boolean);
-      return lines.join('\n');
+      return ['Hello Savera, I would like a quote.', '', ...lines].join('\n');
     };
     form.addEventListener('submit', (e) => {
       e.preventDefault();
