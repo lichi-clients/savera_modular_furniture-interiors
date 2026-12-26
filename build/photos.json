@@ -1,0 +1,690 @@
+[
+ {
+  "slug": "kitchen-bengaluru-open",
+  "cat": "kitchens",
+  "title": "Open-plan wooden kitchen",
+  "place": "Bengaluru",
+  "w": 1280,
+  "h": 977
+ },
+ {
+  "slug": "kitchen-bengaluru-shelves",
+  "cat": "kitchens",
+  "title": "Kitchen with open shelving",
+  "place": "Bengaluru",
+  "w": 961,
+  "h": 1280
+ },
+ {
+  "slug": "kitchen-kanpur-island",
+  "cat": "kitchens",
+  "title": "Island kitchen with track lighting",
+  "place": "Kanpur",
+  "w": 1600,
+  "h": 918
+ },
+ {
+  "slug": "kitchen-kanpur-u",
+  "cat": "kitchens",
+  "title": "U-shaped kitchen with breakfast counter",
+  "place": "Kanpur",
+  "w": 1283,
+  "h": 974
+ },
+ {
+  "slug": "kitchen-chandivali-teal",
+  "cat": "kitchens",
+  "title": "Teal kitchen with fluted glass",
+  "place": "Chandivali, Mumbai",
+  "w": 743,
+  "h": 1058
+ },
+ {
+  "slug": "kitchen-chandivali-bar",
+  "cat": "kitchens",
+  "title": "Teal kitchen with bar counter",
+  "place": "Chandivali, Mumbai",
+  "w": 773,
+  "h": 1098
+ },
+ {
+  "slug": "kitchen-wadala-checker",
+  "cat": "kitchens",
+  "title": "White kitchen with chequered floor",
+  "place": "Wadala, Mumbai",
+  "w": 960,
+  "h": 1280
+ },
+ {
+  "slug": "kitchen-dadar-open",
+  "cat": "kitchens",
+  "title": "Open kitchen with bar shelf",
+  "place": "Dadar, Mumbai",
+  "w": 835,
+  "h": 468
+ },
+ {
+  "slug": "kitchen-gk2-parallel",
+  "cat": "kitchens",
+  "title": "Parallel kitchen with glass uppers",
+  "place": "GK-II, New Delhi",
+  "w": 750,
+  "h": 1000
+ },
+ {
+  "slug": "kitchen-wadala-grey",
+  "cat": "kitchens",
+  "title": "Grey kitchen with profile handles",
+  "place": "Wadala, Mumbai",
+  "w": 853,
+  "h": 1280
+ },
+ {
+  "slug": "kitchen-wadala-island",
+  "cat": "kitchens",
+  "title": "Kitchen with display shelving",
+  "place": "Wadala, Mumbai",
+  "w": 960,
+  "h": 1280
+ },
+ {
+  "slug": "kitchen-ncr-fluted",
+  "cat": "kitchens",
+  "title": "Kitchen with fluted-glass uppers",
+  "place": "Delhi NCR",
+  "w": 1536,
+  "h": 1024
+ },
+ {
+  "slug": "kitchen-ncr-cashmere",
+  "cat": "kitchens",
+  "title": "Cashmere L-shaped kitchen",
+  "place": "Delhi NCR",
+  "w": 1536,
+  "h": 1024
+ },
+ {
+  "slug": "kitchen-dadar-blue",
+  "cat": "kitchens",
+  "title": "Blue kitchen with wooden open shelf",
+  "place": "Dadar, Mumbai",
+  "w": 864,
+  "h": 974
+ },
+ {
+  "slug": "kitchen-dadar-window",
+  "cat": "kitchens",
+  "title": "Blue and white kitchen",
+  "place": "Dadar, Mumbai",
+  "w": 1280,
+  "h": 960
+ },
+ {
+  "slug": "kitchen-matunga-galley",
+  "cat": "kitchens",
+  "title": "Galley kitchen with glass uppers",
+  "place": "Matunga, Mumbai",
+  "w": 787,
+  "h": 1050
+ },
+ {
+  "slug": "kitchen-mumbai-grey",
+  "cat": "kitchens",
+  "title": "Grey and wood kitchen",
+  "place": "Mumbai",
+  "w": 777,
+  "h": 1161
+ },
+ {
+  "slug": "wardrobe-wallpaper",
+  "cat": "wardrobes",
+  "title": "Wardrobe with wallpaper finish",
+  "place": "Mumbai",
+  "w": 1453,
+  "h": 885
+ },
+ {
+  "slug": "wardrobe-fabric-panel",
+  "cat": "wardrobes",
+  "title": "Panel shutters \u2014 fabric + laminate",
+  "place": "Wardrobe",
+  "w": 1600,
+  "h": 1052
+ },
+ {
+  "slug": "wardrobe-builtin-handle",
+  "cat": "wardrobes",
+  "title": "Laminate with built-in handles",
+  "place": "Mumbai",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "slug": "wardrobe-pu-classic",
+  "cat": "wardrobes",
+  "title": "PU finish wardrobe wall",
+  "place": "Mumbai",
+  "w": 1184,
+  "h": 664
+ },
+ {
+  "slug": "wardrobe-pu-drawers",
+  "cat": "wardrobes",
+  "title": "PU wardrobe with drawers",
+  "place": "Mumbai",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "slug": "wardrobe-gk2-wood",
+  "cat": "wardrobes",
+  "title": "Wood-grain laminate wardrobe",
+  "place": "GK-II, New Delhi",
+  "w": 1200,
+  "h": 1177
+ },
+ {
+  "slug": "wardrobe-walkin-glass",
+  "cat": "wardrobes",
+  "title": "Walk-in with glass and open shelves",
+  "place": "Mumbai",
+  "w": 853,
+  "h": 1280
+ },
+ {
+  "slug": "wardrobe-cane",
+  "cat": "wardrobes",
+  "title": "Laminate + cane wardrobe",
+  "place": "Mumbai",
+  "w": 960,
+  "h": 1280
+ },
+ {
+  "slug": "wardrobe-window-seat",
+  "cat": "wardrobes",
+  "title": "Laminate wardrobe with window seat",
+  "place": "Bedroom",
+  "w": 1280,
+  "h": 960
+ },
+ {
+  "slug": "wardrobe-fabric-glass",
+  "cat": "wardrobes",
+  "title": "Laminate + fabric glass",
+  "place": "Wardrobe",
+  "w": 576,
+  "h": 881
+ },
+ {
+  "slug": "wardrobe-multicolour",
+  "cat": "wardrobes",
+  "title": "Multi-colour wardrobe",
+  "place": "Wardrobe",
+  "w": 864,
+  "h": 1143
+ },
+ {
+  "slug": "wardrobe-kanpur",
+  "cat": "wardrobes",
+  "title": "Wood-grain laminate wall",
+  "place": "Kanpur",
+  "w": 814,
+  "h": 1036
+ },
+ {
+  "slug": "wardrobe-leather",
+  "cat": "wardrobes",
+  "title": "Leather laminate wardrobe",
+  "place": "Wardrobe",
+  "w": 1280,
+  "h": 960
+ },
+ {
+  "slug": "wardrobe-panel-shutter",
+  "cat": "wardrobes",
+  "title": "Laminate + panel shutter",
+  "place": "Wardrobe",
+  "w": 960,
+  "h": 1280
+ },
+ {
+  "slug": "wardrobe-grooves",
+  "cat": "wardrobes",
+  "title": "Laminate with grooves",
+  "place": "Wardrobe",
+  "w": 937,
+  "h": 844
+ },
+ {
+  "slug": "wardrobe-glass-wood",
+  "cat": "wardrobes",
+  "title": "Laminate + glass",
+  "place": "Wardrobe",
+  "w": 1280,
+  "h": 960
+ },
+ {
+  "slug": "wardrobe-walkin-fabric",
+  "cat": "wardrobes",
+  "title": "Walk-in with fabric-glass shutters",
+  "place": "Wardrobe",
+  "w": 1084,
+  "h": 690
+ },
+ {
+  "slug": "wardrobe-bronze-glass",
+  "cat": "wardrobes",
+  "title": "Laminate + fabric glass",
+  "place": "Wardrobe",
+  "w": 949,
+  "h": 1082
+ },
+ {
+  "slug": "wardrobe-grooves-2",
+  "cat": "wardrobes",
+  "title": "Laminate with grooves",
+  "place": "Wardrobe",
+  "w": 960,
+  "h": 1280
+ },
+ {
+  "slug": "wardrobe-pu-white",
+  "cat": "wardrobes",
+  "title": "PU wardrobe with study unit",
+  "place": "Wardrobe",
+  "w": 1199,
+  "h": 651
+ },
+ {
+  "slug": "wardrobe-dual",
+  "cat": "wardrobes",
+  "title": "Dual laminate wardrobe",
+  "place": "Wardrobe",
+  "w": 1245,
+  "h": 576
+ },
+ {
+  "slug": "home-prateek-living",
+  "cat": "homes",
+  "title": "Premium home interiors",
+  "place": "Prateek Edifice, Noida",
+  "w": 852,
+  "h": 568
+ },
+ {
+  "slug": "home-blossom-dining",
+  "cat": "homes",
+  "title": "Premium home interiors",
+  "place": "Blossom County, Noida",
+  "w": 692,
+  "h": 461
+ },
+ {
+  "slug": "home-blossom-living",
+  "cat": "homes",
+  "title": "Premium home interiors",
+  "place": "Blossom County, Noida",
+  "w": 678,
+  "h": 452
+ },
+ {
+  "slug": "home-blossom-bedroom",
+  "cat": "homes",
+  "title": "Premium home interiors",
+  "place": "Blossom County, Noida",
+  "w": 762,
+  "h": 508
+ },
+ {
+  "slug": "home-blossom-kids",
+  "cat": "homes",
+  "title": "Kids room with study",
+  "place": "Blossom County, Noida",
+  "w": 1024,
+  "h": 682
+ },
+ {
+  "slug": "home-gulmohar-living",
+  "cat": "homes",
+  "title": "Premium home interiors",
+  "place": "Gulmohar Enclave, New Delhi",
+  "w": 771,
+  "h": 578
+ },
+ {
+  "slug": "home-gulmohar-mirror",
+  "cat": "homes",
+  "title": "Premium home interiors",
+  "place": "Gulmohar Enclave, New Delhi",
+  "w": 652,
+  "h": 489
+ },
+ {
+  "slug": "home-mahagun-wardrobes",
+  "cat": "homes",
+  "title": "300+ wardrobes for Mahagun Mezzaria",
+  "place": "Noida",
+  "w": 515,
+  "h": 584
+ },
+ {
+  "slug": "home-hideaway-bed",
+  "cat": "homes",
+  "title": "Hide-away double bed",
+  "place": "Space-saving furniture",
+  "w": 768,
+  "h": 934
+ },
+ {
+  "slug": "home-mumbai-kitchen",
+  "cat": "homes",
+  "title": "Premium kitchen",
+  "place": "Mumbai",
+  "w": 867,
+  "h": 1156
+ },
+ {
+  "slug": "home-mumbai-door",
+  "cat": "homes",
+  "title": "Premium door and frame paint finish",
+  "place": "Mumbai",
+  "w": 1280,
+  "h": 960
+ },
+ {
+  "slug": "home-dwarka-flats",
+  "cat": "homes",
+  "title": "Kitchens and wardrobes for 4 builder floors",
+  "place": "Dwarka, New Delhi",
+  "w": 576,
+  "h": 1154
+ },
+ {
+  "slug": "hosp-oyo-gk2",
+  "cat": "hospitality",
+  "title": "OYO Metro Home",
+  "place": "GK-II, New Delhi",
+  "w": 714,
+  "h": 476
+ },
+ {
+  "slug": "hosp-oyo-gk2-bedroom",
+  "cat": "hospitality",
+  "title": "OYO Metro Home",
+  "place": "GK-II, New Delhi",
+  "w": 953,
+  "h": 554
+ },
+ {
+  "slug": "hosp-oyo-pune",
+  "cat": "hospitality",
+  "title": "OYO Home",
+  "place": "Hinjewadi, Pune",
+  "w": 773,
+  "h": 515
+ },
+ {
+  "slug": "hosp-oyo-lonavla",
+  "cat": "hospitality",
+  "title": "OYO Home",
+  "place": "Puraniks, Lonavla",
+  "w": 750,
+  "h": 496
+ },
+ {
+  "slug": "hosp-oyo-jangpura",
+  "cat": "hospitality",
+  "title": "OYO Home",
+  "place": "Jangpura, New Delhi",
+  "w": 865,
+  "h": 577
+ },
+ {
+  "slug": "hosp-oyo-harinagar",
+  "cat": "hospitality",
+  "title": "OYO Home",
+  "place": "Hari Nagar, New Delhi",
+  "w": 487,
+  "h": 562
+ },
+ {
+  "slug": "hosp-jadooz-vr",
+  "cat": "hospitality",
+  "title": "JADOOZ VR Zone",
+  "place": "Vrindavan",
+  "w": 551,
+  "h": 418
+ },
+ {
+  "slug": "hosp-sheraton-furniture",
+  "cat": "hospitality",
+  "title": "Furniture for Sheraton Hotel",
+  "place": "Mauritius",
+  "w": 686,
+  "h": 515
+ },
+ {
+  "slug": "hosp-sheraton-vanity",
+  "cat": "hospitality",
+  "title": "Vanity units for Sheraton Hotel",
+  "place": "Mauritius",
+  "w": 700,
+  "h": 524
+ },
+ {
+  "slug": "office-airtel-nxtra-pune",
+  "cat": "offices",
+  "title": "Airtel Nxtra",
+  "place": "Hinjewadi, Pune",
+  "w": 640,
+  "h": 480
+ },
+ {
+  "slug": "office-airtel-nxtra-cafe",
+  "cat": "offices",
+  "title": "Airtel Nxtra \u2014 cafeteria",
+  "place": "Hinjewadi, Pune",
+  "w": 662,
+  "h": 455
+ },
+ {
+  "slug": "office-airtel-nxtra-lounge",
+  "cat": "offices",
+  "title": "Airtel Nxtra \u2014 lounge",
+  "place": "Hinjewadi, Pune",
+  "w": 755,
+  "h": 566
+ },
+ {
+  "slug": "office-airtel-bengaluru",
+  "cat": "offices",
+  "title": "Airtel, Divyashree Towers",
+  "place": "Bengaluru",
+  "w": 849,
+  "h": 410
+ },
+ {
+  "slug": "office-airtel-bengaluru-cafe",
+  "cat": "offices",
+  "title": "Airtel, Divyashree Towers",
+  "place": "Bengaluru",
+  "w": 882,
+  "h": 579
+ },
+ {
+  "slug": "office-airtel-bengaluru-meet",
+  "cat": "offices",
+  "title": "Airtel, Divyashree Towers",
+  "place": "Bengaluru",
+  "w": 1080,
+  "h": 810
+ },
+ {
+  "slug": "office-bharti-foundation",
+  "cat": "offices",
+  "title": "Bharti Foundation office",
+  "place": "Gurgaon",
+  "w": 1080,
+  "h": 1080
+ },
+ {
+  "slug": "office-wynk-quiet-room",
+  "cat": "offices",
+  "title": "WYNK Music \u2014 quiet rooms",
+  "place": "Gurgaon",
+  "w": 963,
+  "h": 1280
+ },
+ {
+  "slug": "office-techm-pune",
+  "cat": "offices",
+  "title": "Tech Mahindra",
+  "place": "Hinjewadi, Pune",
+  "w": 1280,
+  "h": 960
+ },
+ {
+  "slug": "office-ekvity",
+  "cat": "offices",
+  "title": "Ekvity \u2014 workstations",
+  "place": "Mumbai",
+  "w": 750,
+  "h": 1125
+ },
+ {
+  "slug": "office-ekvity-conference",
+  "cat": "offices",
+  "title": "Ekvity \u2014 conference room",
+  "place": "Mumbai",
+  "w": 609,
+  "h": 903
+ },
+ {
+  "slug": "office-cf-global",
+  "cat": "offices",
+  "title": "CF Global office",
+  "place": "Dwarka, New Delhi",
+  "w": 681,
+  "h": 512
+ },
+ {
+  "slug": "office-icici",
+  "cat": "offices",
+  "title": "ICICI Bank",
+  "place": "Gurgaon",
+  "w": 1040,
+  "h": 780
+ },
+ {
+  "slug": "office-noida-one",
+  "cat": "offices",
+  "title": "C-110, Noida One",
+  "place": "Sector 62, Noida",
+  "w": 747,
+  "h": 560
+ },
+ {
+  "slug": "office-callcentre-conference",
+  "cat": "offices",
+  "title": "Call centre \u2014 conference room",
+  "place": "Modular furniture",
+  "w": 645,
+  "h": 751
+ },
+ {
+  "slug": "office-pvcs",
+  "cat": "offices",
+  "title": "PVCS office",
+  "place": "Greater Noida",
+  "w": 749,
+  "h": 999
+ },
+ {
+  "slug": "office-techm-noida",
+  "cat": "offices",
+  "title": "Tech Mahindra office (Tata Projects)",
+  "place": "Noida SEZ",
+  "w": 686,
+  "h": 515
+ },
+ {
+  "slug": "infra-t1-shops",
+  "cat": "infrastructure",
+  "title": "15 shops, Departure Hall \u2014 Terminal 1",
+  "place": "Delhi Airport (L&T)",
+  "w": 706,
+  "h": 530
+ },
+ {
+  "slug": "infra-t1-departure",
+  "cat": "infrastructure",
+  "title": "Departure Hall interiors \u2014 Terminal 1",
+  "place": "Delhi Airport (L&T)",
+  "w": 753,
+  "h": 565
+ },
+ {
+  "slug": "infra-t1-arrival-shops",
+  "cat": "infrastructure",
+  "title": "Shops outside Arrival Hall \u2014 Terminal 1",
+  "place": "Delhi Airport (L&T)",
+  "w": 896,
+  "h": 672
+ },
+ {
+  "slug": "infra-t1-counters",
+  "cat": "infrastructure",
+  "title": "Airline counters, Arrival Hall \u2014 Terminal 1",
+  "place": "Delhi Airport (L&T)",
+  "w": 1599,
+  "h": 1200
+ },
+ {
+  "slug": "infra-lucknow-vip",
+  "cat": "infrastructure",
+  "title": "VIP Lounge",
+  "place": "Lucknow Airport (Adani)",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "slug": "infra-lucknow-vip-2",
+  "cat": "infrastructure",
+  "title": "VIP Lounge",
+  "place": "Lucknow Airport (Adani)",
+  "w": 912,
+  "h": 684
+ },
+ {
+  "slug": "infra-lucknow-aocc",
+  "cat": "infrastructure",
+  "title": "AOCC office",
+  "place": "Lucknow Airport (Adani)",
+  "w": 683,
+  "h": 504
+ },
+ {
+  "slug": "infra-lucknow-meeting",
+  "cat": "infrastructure",
+  "title": "AOCC meeting room",
+  "place": "Lucknow Airport (Adani)",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "slug": "infra-t1-ceiling",
+  "cat": "infrastructure",
+  "title": "Grid and gypsum ceilings \u2014 Terminal 1",
+  "place": "Delhi Airport (L&T)",
+  "w": 1133,
+  "h": 561
+ },
+ {
+  "slug": "infra-toilet-cubicles",
+  "cat": "infrastructure",
+  "title": "Toilet cubicles, Tech Mahindra",
+  "place": "Phase 2, Noida",
+  "w": 760,
+  "h": 392
+ }
+]
